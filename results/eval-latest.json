@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "listings": 1000,
  "queries": 200,
  "models": {
@@ -21,9 +21,9 @@
     "violations": 0,
     "violationsTruth": 0,
     "parseExact": 0.995,
-    "p50Ms": 36,
-    "p95Ms": 96,
-    "usdPer1k": 0.00072
+    "p50Ms": 29,
+    "p95Ms": 85,
+    "usdPer1k": 0.00064
    },
    "perPortal": {
     "cars": {
@@ -36,9 +36,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 42,
-     "p95Ms": 90,
-     "usdPer1k": 0.00075
+     "p50Ms": 45,
+     "p95Ms": 103,
+     "usdPer1k": 0.00078
     },
     "homes": {
      "n": 40,
@@ -50,9 +50,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 24,
-     "p95Ms": 88,
-     "usdPer1k": 0.00067
+     "p50Ms": 30,
+     "p95Ms": 75,
+     "usdPer1k": 0.00066
     },
     "rentals": {
      "n": 40,
@@ -64,9 +64,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 39,
-     "p95Ms": 101,
-     "usdPer1k": 0.00079
+     "p50Ms": 22,
+     "p95Ms": 77,
+     "usdPer1k": 0.00057
     },
     "jobs": {
      "n": 40,
@@ -78,9 +78,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 39,
-     "p95Ms": 116,
-     "usdPer1k": 0.00079
+     "p50Ms": 34,
+     "p95Ms": 82,
+     "usdPer1k": 0.00066
     },
     "marketplace": {
      "n": 40,
@@ -92,9 +92,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 0.975,
-     "p50Ms": 35,
-     "p95Ms": 76,
-     "usdPer1k": 0.00061
+     "p50Ms": 24,
+     "p95Ms": 64,
+     "usdPer1k": 0.00053
     }
    },
    "perCategory": {
@@ -108,9 +108,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 57,
-     "p95Ms": 95,
-     "usdPer1k": 0.00088
+     "p50Ms": 31,
+     "p95Ms": 75,
+     "usdPer1k": 0.00068
     },
     "filter_semantic": {
      "n": 40,
@@ -122,9 +122,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 47,
-     "p95Ms": 96,
-     "usdPer1k": 0.00081
+     "p50Ms": 26,
+     "p95Ms": 80,
+     "usdPer1k": 0.00065
     },
     "paraphrase": {
      "n": 30,
@@ -136,9 +136,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 38,
-     "p95Ms": 116,
-     "usdPer1k": 0.0008
+     "p50Ms": 30,
+     "p95Ms": 105,
+     "usdPer1k": 0.00073
     },
     "cross_language": {
      "n": 30,
@@ -150,9 +150,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 32,
-     "p95Ms": 132,
-     "usdPer1k": 0.00068
+     "p50Ms": 36,
+     "p95Ms": 98,
+     "usdPer1k": 0.00073
     },
     "typo": {
      "n": 30,
@@ -164,9 +164,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 0.967,
-     "p50Ms": 30,
-     "p95Ms": 93,
-     "usdPer1k": 0.00072
+     "p50Ms": 31,
+     "p95Ms": 84,
+     "usdPer1k": 0.00062
     },
     "impossible": {
      "n": 30,
@@ -178,9 +178,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 15,
-     "p95Ms": 38,
-     "usdPer1k": 0.00038
+     "p50Ms": 17,
+     "p95Ms": 46,
+     "usdPer1k": 0.0004
     }
    },
    "perLang": {
@@ -194,9 +194,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 40,
-     "p95Ms": 143,
-     "usdPer1k": 0.00076
+     "p50Ms": 28,
+     "p95Ms": 94,
+     "usdPer1k": 0.00064
     },
     "en": {
      "n": 39,
@@ -208,9 +208,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 36,
-     "p95Ms": 91,
-     "usdPer1k": 0.00067
+     "p50Ms": 30,
+     "p95Ms": 77,
+     "usdPer1k": 0.00062
     },
     "fr": {
      "n": 36,
@@ -222,9 +222,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 38,
-     "p95Ms": 116,
-     "usdPer1k": 0.00083
+     "p50Ms": 25,
+     "p95Ms": 95,
+     "usdPer1k": 0.00065
     },
     "es": {
      "n": 42,
@@ -236,9 +236,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 0.976,
-     "p50Ms": 36,
+     "p50Ms": 32,
      "p95Ms": 93,
-     "usdPer1k": 0.00071
+     "usdPer1k": 0.0007
     },
     "pl": {
      "n": 44,
@@ -250,9 +250,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 34,
-     "p95Ms": 95,
-     "usdPer1k": 0.00066
+     "p50Ms": 29,
+     "p95Ms": 68,
+     "usdPer1k": 0.00059
     }
    }
   },
@@ -267,9 +267,9 @@
     "violations": 0,
     "violationsTruth": 0,
     "parseExact": 0.995,
-    "p50Ms": 488,
-    "p95Ms": 2160,
-    "usdPer1k": 0.01197
+    "p50Ms": 481,
+    "p95Ms": 2201,
+    "usdPer1k": 0.01201
    },
    "perPortal": {
     "cars": {
@@ -282,9 +282,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 323,
-     "p95Ms": 2269,
-     "usdPer1k": 0.01183
+     "p50Ms": 281,
+     "p95Ms": 2311,
+     "usdPer1k": 0.01187
     },
     "homes": {
      "n": 40,
@@ -296,9 +296,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 308,
-     "p95Ms": 1936,
-     "usdPer1k": 0.01218
+     "p50Ms": 497,
+     "p95Ms": 1901,
+     "usdPer1k": 0.01221
     },
     "rentals": {
      "n": 40,
@@ -310,9 +310,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 590,
-     "p95Ms": 2158,
-     "usdPer1k": 0.01433
+     "p50Ms": 594,
+     "p95Ms": 2150,
+     "usdPer1k": 0.01438
     },
     "jobs": {
      "n": 40,
@@ -324,9 +324,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 674,
-     "p95Ms": 2242,
-     "usdPer1k": 0.01408
+     "p50Ms": 594,
+     "p95Ms": 2224,
+     "usdPer1k": 0.01409
     },
     "marketplace": {
      "n": 40,
@@ -338,9 +338,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 0.975,
-     "p50Ms": 269,
-     "p95Ms": 1379,
-     "usdPer1k": 0.00743
+     "p50Ms": 264,
+     "p95Ms": 1484,
+     "usdPer1k": 0.0075
     }
    },
    "perCategory": {
@@ -354,9 +354,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 58,
-     "p95Ms": 1863,
-     "usdPer1k": 0.00503
+     "p50Ms": 87,
+     "p95Ms": 1877,
+     "usdPer1k": 0.00511
     },
     "filter_semantic": {
      "n": 40,
@@ -368,9 +368,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 800,
-     "p95Ms": 2193,
-     "usdPer1k": 0.01553
+     "p50Ms": 792,
+     "p95Ms": 2286,
+     "usdPer1k": 0.01555
     },
     "paraphrase": {
      "n": 30,
@@ -382,9 +382,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 1111,
-     "p95Ms": 2269,
-     "usdPer1k": 0.01714
+     "p50Ms": 1117,
+     "p95Ms": 2193,
+     "usdPer1k": 0.01717
     },
     "cross_language": {
      "n": 30,
@@ -396,9 +396,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 1048,
-     "p95Ms": 2198,
-     "usdPer1k": 0.0165
+     "p50Ms": 1078,
+     "p95Ms": 2210,
+     "usdPer1k": 0.01657
     },
     "typo": {
      "n": 30,
@@ -410,9 +410,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 0.967,
-     "p50Ms": 1312,
-     "p95Ms": 2242,
-     "usdPer1k": 0.01841
+     "p50Ms": 1327,
+     "p95Ms": 2433,
+     "usdPer1k": 0.01845
     },
     "impossible": {
      "n": 30,
@@ -424,9 +424,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 15,
-     "p95Ms": 26,
-     "usdPer1k": 0.00034
+     "p50Ms": 16,
+     "p95Ms": 33,
+     "usdPer1k": 0.00035
     }
    },
    "perLang": {
@@ -440,9 +440,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 271,
-     "p95Ms": 2387,
-     "usdPer1k": 0.00906
+     "p50Ms": 264,
+     "p95Ms": 2311,
+     "usdPer1k": 0.00912
     },
     "en": {
      "n": 39,
@@ -455,8 +455,8 @@
      "violationsTruth": 0,
      "parseExact": 1,
      "p50Ms": 488,
-     "p95Ms": 2145,
-     "usdPer1k": 0.01292
+     "p95Ms": 2122,
+     "usdPer1k": 0.01294
     },
     "fr": {
      "n": 36,
@@ -468,9 +468,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 334,
-     "p95Ms": 2198,
-     "usdPer1k": 0.01124
+     "p50Ms": 345,
+     "p95Ms": 2320,
+     "usdPer1k": 0.01127
     },
     "es": {
      "n": 42,
@@ -482,9 +482,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 0.976,
-     "p50Ms": 748,
-     "p95Ms": 2098,
-     "usdPer1k": 0.01346
+     "p50Ms": 792,
+     "p95Ms": 2139,
+     "usdPer1k": 0.01354
     },
     "pl": {
      "n": 44,
@@ -496,9 +496,9 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 584,
-     "p95Ms": 2242,
-     "usdPer1k": 0.01288
+     "p50Ms": 497,
+     "p95Ms": 2201,
+     "usdPer1k": 0.0129
     }
    }
   },
@@ -514,8 +514,8 @@
     "violationsTruth": 270,
     "parseExact": 0.995,
     "p50Ms": 18,
-    "p95Ms": 27,
-    "usdPer1k": 0.00041
+    "p95Ms": 32,
+    "usdPer1k": 0.00044
    },
    "perPortal": {
     "cars": {
@@ -528,9 +528,9 @@
      "violations": 0,
      "violationsTruth": 36,
      "parseExact": 1,
-     "p50Ms": 18,
-     "p95Ms": 25,
-     "usdPer1k": 0.0004
+     "p50Ms": 19,
+     "p95Ms": 30,
+     "usdPer1k": 0.00041
     },
     "homes": {
      "n": 40,
@@ -542,7 +542,7 @@
      "violations": 0,
      "violationsTruth": 95,
      "parseExact": 1,
-     "p50Ms": 18,
+     "p50Ms": 17,
      "p95Ms": 27,
      "usdPer1k": 0.00045
     },
@@ -556,9 +556,9 @@
      "violations": 0,
      "violationsTruth": 30,
      "parseExact": 1,
-     "p50Ms": 20,
-     "p95Ms": 27,
-     "usdPer1k": 0.00044
+     "p50Ms": 19,
+     "p95Ms": 31,
+     "usdPer1k": 0.00046
     },
     "jobs": {
      "n": 40,
@@ -570,9 +570,9 @@
      "violations": 0,
      "violationsTruth": 37,
      "parseExact": 1,
-     "p50Ms": 16,
-     "p95Ms": 26,
-     "usdPer1k": 0.00041
+     "p50Ms": 20,
+     "p95Ms": 60,
+     "usdPer1k": 0.00053
     },
     "marketplace": {
      "n": 40,
@@ -584,9 +584,9 @@
      "violations": 0,
      "violationsTruth": 72,
      "parseExact": 0.975,
-     "p50Ms": 14,
-     "p95Ms": 26,
-     "usdPer1k": 0.00036
+     "p50Ms": 17,
+     "p95Ms": 23,
+     "usdPer1k": 0.00035
     }
    },
    "perCategory": {
@@ -600,9 +600,9 @@
      "violations": 0,
      "violationsTruth": 32,
      "parseExact": 1,
-     "p50Ms": 19,
-     "p95Ms": 28,
-     "usdPer1k": 0.00044
+     "p50Ms": 21,
+     "p95Ms": 45,
+     "usdPer1k": 0.00048
     },
     "filter_semantic": {
      "n": 40,
@@ -614,9 +614,9 @@
      "violations": 0,
      "violationsTruth": 55,
      "parseExact": 1,
-     "p50Ms": 19,
-     "p95Ms": 26,
-     "usdPer1k": 0.00041
+     "p50Ms": 21,
+     "p95Ms": 51,
+     "usdPer1k": 0.0005
     },
     "paraphrase": {
      "n": 30,
@@ -628,8 +628,8 @@
      "violations": 0,
      "violationsTruth": 50,
      "parseExact": 1,
-     "p50Ms": 20,
-     "p95Ms": 29,
+     "p50Ms": 21,
+     "p95Ms": 31,
      "usdPer1k": 0.00047
     },
     "cross_language": {
@@ -643,8 +643,8 @@
      "violationsTruth": 76,
      "parseExact": 1,
      "p50Ms": 17,
-     "p95Ms": 27,
-     "usdPer1k": 0.00044
+     "p95Ms": 28,
+     "usdPer1k": 0.00045
     },
     "typo": {
      "n": 30,
@@ -657,8 +657,8 @@
      "violationsTruth": 57,
      "parseExact": 0.967,
      "p50Ms": 18,
-     "p95Ms": 24,
-     "usdPer1k": 0.00043
+     "p95Ms": 28,
+     "usdPer1k": 0.00044
     },
     "impossible": {
      "n": 30,
@@ -672,7 +672,7 @@
      "parseExact": 1,
      "p50Ms": 9,
      "p95Ms": 12,
-     "usdPer1k": 0.00028
+     "usdPer1k": 0.00027
     }
    },
    "perLang": {
@@ -686,9 +686,9 @@
      "violations": 0,
      "violationsTruth": 26,
      "parseExact": 1,
-     "p50Ms": 18,
-     "p95Ms": 27,
-     "usdPer1k": 0.0004
+     "p50Ms": 19,
+     "p95Ms": 42,
+     "usdPer1k": 0.00042
     },
     "en": {
      "n": 39,
@@ -700,9 +700,9 @@
      "violations": 0,
      "violationsTruth": 42,
      "parseExact": 1,
-     "p50Ms": 19,
-     "p95Ms": 33,
-     "usdPer1k": 0.0004
+     "p50Ms": 17,
+     "p95Ms": 29,
+     "usdPer1k": 0.00041
     },
     "fr": {
      "n": 36,
@@ -715,8 +715,8 @@
      "violationsTruth": 39,
      "parseExact": 1,
      "p50Ms": 17,
-     "p95Ms": 28,
-     "usdPer1k": 0.00044
+     "p95Ms": 60,
+     "usdPer1k": 0.0005
     },
     "es": {
      "n": 42,
@@ -729,8 +729,8 @@
      "violationsTruth": 90,
      "parseExact": 0.976,
      "p50Ms": 18,
-     "p95Ms": 26,
-     "usdPer1k": 0.00042
+     "p95Ms": 32,
+     "usdPer1k": 0.00045
     },
     "pl": {
      "n": 44,
@@ -743,8 +743,8 @@
      "violationsTruth": 73,
      "parseExact": 1,
      "p50Ms": 17,
-     "p95Ms": 24,
-     "usdPer1k": 0.0004
+     "p95Ms": 44,
+     "usdPer1k": 0.00042
     }
    }
   },
@@ -759,9 +759,9 @@
     "violations": 0,
     "violationsTruth": 296,
     "parseExact": 0.995,
-    "p50Ms": 316,
-    "p95Ms": 2185,
-    "usdPer1k": 0.0109
+    "p50Ms": 339,
+    "p95Ms": 2152,
+    "usdPer1k": 0.01092
    },
    "perPortal": {
     "cars": {
@@ -774,9 +774,9 @@
      "violations": 0,
      "violationsTruth": 38,
      "parseExact": 1,
-     "p50Ms": 285,
-     "p95Ms": 2185,
-     "usdPer1k": 0.01101
+     "p50Ms": 262,
+     "p95Ms": 2166,
+     "usdPer1k": 0.01102
     },
     "homes": {
      "n": 40,
@@ -789,8 +789,8 @@
      "violationsTruth": 114,
      "parseExact": 1,
      "p50Ms": 392,
-     "p95Ms": 1879,
-     "usdPer1k": 0.01127
+     "p95Ms": 1882,
+     "usdPer1k": 0.01129
     },
     "rentals": {
      "n": 40,
@@ -802,9 +802,9 @@
      "violations": 0,
      "violationsTruth": 32,
      "parseExact": 1,
-     "p50Ms": 523,
-     "p95Ms": 2347,
-     "usdPer1k": 0.01399
+     "p50Ms": 589,
+     "p95Ms": 2035,
+     "usdPer1k": 0.01404
     },
     "jobs": {
      "n": 40,
@@ -816,8 +816,8 @@
      "violations": 0,
      "violationsTruth": 40,
      "parseExact": 1,
-     "p50Ms": 406,
-     "p95Ms": 2294,
+     "p50Ms": 369,
+     "p95Ms": 2288,
      "usdPer1k": 0.01193
     },
     "marketplace": {
@@ -830,9 +830,9 @@
      "violations": 0,
      "violationsTruth": 72,
      "parseExact": 0.975,
-     "p50Ms": 193,
-     "p95Ms": 1355,
-     "usdPer1k": 0.00631
+     "p50Ms": 182,
+     "p95Ms": 1335,
+     "usdPer1k": 0.0063
     }
    },
    "perCategory": {
@@ -846,9 +846,9 @@
      "violations": 0,
      "violationsTruth": 34,
      "parseExact": 1,
-     "p50Ms": 24,
-     "p95Ms": 1883,
-     "usdPer1k": 0.00425
+     "p50Ms": 25,
+     "p95Ms": 1780,
+     "usdPer1k": 0.00423
     },
     "filter_semantic": {
      "n": 40,
@@ -860,9 +860,9 @@
      "violations": 0,
      "violationsTruth": 62,
      "parseExact": 1,
-     "p50Ms": 832,
-     "p95Ms": 2185,
-     "usdPer1k": 0.01516
+     "p50Ms": 875,
+     "p95Ms": 2166,
+     "usdPer1k": 0.0152
     },
     "paraphrase": {
      "n": 30,
@@ -874,9 +874,9 @@
      "violations": 0,
      "violationsTruth": 56,
      "parseExact": 1,
-     "p50Ms": 653,
-     "p95Ms": 3014,
-     "usdPer1k": 0.01496
+     "p50Ms": 643,
+     "p95Ms": 2152,
+     "usdPer1k": 0.01498
     },
     "cross_language": {
      "n": 30,
@@ -888,9 +888,9 @@
      "violations": 0,
      "violationsTruth": 84,
      "parseExact": 1,
-     "p50Ms": 883,
-     "p95Ms": 2220,
-     "usdPer1k": 0.01525
+     "p50Ms": 885,
+     "p95Ms": 2200,
+     "usdPer1k": 0.01524
     },
     "typo": {
      "n": 30,
@@ -902,9 +902,9 @@
      "violations": 0,
      "violationsTruth": 60,
      "parseExact": 0.967,
-     "p50Ms": 1265,
-     "p95Ms": 2156,
-     "usdPer1k": 0.01624
+     "p50Ms": 1064,
+     "p95Ms": 2303,
+     "usdPer1k": 0.0163
     },
     "impossible": {
      "n": 30,
@@ -916,8 +916,8 @@
      "violations": 0,
      "violationsTruth": 0,
      "parseExact": 1,
-     "p50Ms": 14,
-     "p95Ms": 22,
+     "p50Ms": 15,
+     "p95Ms": 26,
      "usdPer1k": 0.00033
     }
    },
@@ -932,9 +932,9 @@
      "violations": 0,
      "violationsTruth": 27,
      "parseExact": 1,
-     "p50Ms": 277,
-     "p95Ms": 2210,
-     "usdPer1k": 0.00919
+     "p50Ms": 262,
+     "p95Ms": 2148,
+     "usdPer1k": 0.0092
     },
     "en": {
      "n": 39,
@@ -946,9 +946,9 @@
      "violations": 0,
      "violationsTruth": 45,
      "parseExact": 1,
-     "p50Ms": 304,
-     "p95Ms": 2091,
-     "usdPer1k": 0.00983
+     "p50Ms": 312,
+     "p95Ms": 2058,
+     "usdPer1k": 0.00988
     },
     "fr": {
      "n": 36,
@@ -960,9 +960,9 @@
      "violations": 0,
      "violationsTruth": 52,
      "parseExact": 1,
-     "p50Ms": 220,
-     "p95Ms": 2359,
-     "usdPer1k": 0.01038
+     "p50Ms": 170,
+     "p95Ms": 2303,
+     "usdPer1k": 0.01041
     },
     "es": {
      "n": 42,
@@ -974,9 +974,9 @@
      "violations": 0,
      "violationsTruth": 92,
      "parseExact": 0.976,
-     "p50Ms": 656,
-     "p95Ms": 2156,
-     "usdPer1k": 0.01311
+     "p50Ms": 643,
+     "p95Ms": 2146,
+     "usdPer1k": 0.0131
     },
     "pl": {
      "n": 44,
@@ -988,8 +988,8 @@
      "violations": 0,
      "violationsTruth": 80,
      "parseExact": 1,
-     "p50Ms": 481,
-     "p95Ms": 2169,
+     "p50Ms": 478,
+     "p95Ms": 2166,
      "usdPer1k": 0.01168
     }
    }
